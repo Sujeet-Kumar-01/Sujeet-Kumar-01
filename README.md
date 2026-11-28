@@ -1,6 +1,6 @@
-## Hi there 👋
 
-# 👨‍💻 Sujeet Kumar | Full-Stack Developer
+# 👨‍💻 Sujeet Kumar |  Innovation | Developement | AI 
+### Full-Stack Developer
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+%26+Enthusiast;Problem+Solver;Building+Ideas+Into+Reality" alt="Typing SVG" />
@@ -58,7 +58,7 @@ I enjoy transforming ideas into real-world applications through software develop
 
 ### Others
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,figma,canva,pandas,numpy,matplotlib,">
+  <img src="https://skillicons.dev/icons?i=arduino,figma,pandas,numpy,matplotlib,,canva">
 </p>
 
 ---
